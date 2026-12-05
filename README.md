@@ -10,6 +10,7 @@ I build practical software at the intersection of private AI, research engineeri
 |---|---|
 | [OpenPip](https://github.com/dustymclean/openpip) | Local Ollama coworker, Python file tools, catalog comparison, extensible connectors |
 | [R.A.D.A.R. Intelligence Engine](https://github.com/dustymclean/RADAR-Intelligence-Engine) | Evidence-to-decision workflow: Retrieve, Analyze, Document, Advise, Report |
+| [MicroForge OS](https://github.com/dustymclean/microforge-os) | Parametric 3D workbench, local Ollama part drafts, CAD templates and simulated production queue |
 | [MED-ATLAS](https://github.com/dustymclean/med-atlas) | Research software prototype with a standalone interactive demonstration |
 
 ## What I work on
